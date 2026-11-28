@@ -520,7 +520,7 @@
     document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
     // 5. Direct Google Sheets RSVP Submission
-    const GOOGLE_SHEET_WEBHOOK_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL";
+    const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbyqnV7eFCld571A1djfS5V8M1gZtva3ktsLLUV1TmxgYFcAv4eipNMLmsLlWjeQNyoSLg/exec";
 
     document.getElementById('rsvpForm').addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -534,7 +534,7 @@
       btn.textContent = 'Sending RSVP...';
 
       try {
-        if (GOOGLE_SHEET_WEBHOOK_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+        if (GOOGLE_SHEET_WEBHOOK_URL === "https://script.google.com/macros/s/AKfycbyqnV7eFCld571A1djfS5V8M1gZtva3ktsLLUV1TmxgYFcAv4eipNMLmsLlWjeQNyoSLg/exec") {
           await new Promise(r => setTimeout(r, 600));
           status.className = 'text-center p-4 rounded-2xl text-sm bg-sageLight text-sageDeep border border-sage/30';
           status.innerHTML = `<strong>Thank you, ${payload.fullName}!</strong> Your RSVP &amp; arrival ETA have been recorded in preview mode. Paste your Google Sheet Web App URL in <code>index.html</code> to save live responses.`;
