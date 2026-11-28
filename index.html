@@ -408,112 +408,83 @@
 
   <!-- RSVP Section -->
   <section id="rsvp" class="py-24 px-4 bg-ivoryDark/70 border-t border-gold/20">
-    <div class="max-w-5xl mx-auto fade-up">
-      <div class="grid lg:grid-cols-12 gap-8 items-end">
-        <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-12 gold-border shadow-md">
-          <div class="text-center mb-8">
-            <span class="text-xs uppercase tracking-[0.28em] text-goldDark font-semibold">Kindly Respond</span>
-            <h2 class="font-serif text-4xl sm:text-5xl text-sageDeep mt-2 font-semibold">RSVP</h2>
-            <p class="text-sm text-charcoal/75 mt-2">Please confirm your presence &amp; travel details by <strong>15th December 2026</strong>.</p>
-          </div>
-
-          <form id="rsvpForm" class="space-y-5">
-            <div class="grid sm:grid-cols-2 gap-5">
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Full Name *</label>
-                <input type="text" name="fullName" required placeholder="e.g., Rohan Kulkarni"
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
-              </div>
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">WhatsApp / Phone *</label>
-                <input type="tel" name="phone" required placeholder="+91 98765 43210"
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
-              </div>
-            </div>
-
-            <div class="grid sm:grid-cols-2 gap-5">
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Will You Join Us? *</label>
-                <select name="attending" required
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
-                  <option value="Joyfully Accepts">Joyfully Accepts</option>
-                  <option value="Regretfully Declines">Regretfully Declines</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Number of Guests *</label>
-                <select name="guests" required
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
-                  <option value="1">1 Guest</option>
-                  <option value="2">2 Guests</option>
-                  <option value="3">3 Guests</option>
-                  <option value="4">4 Guests</option>
-                  <option value="5+">5+ Family Group</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="grid sm:grid-cols-2 gap-5">
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Side</label>
-                <select name="side"
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
-                  <option value="Groom (Parimal)">Groom's Side (Parimal)</option>
-                  <option value="Bride (Vaishnavi)">Bride's Side (Vaishnavi)</option>
-                  <option value="Common Friends">Common Friends</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Arrival Point &amp; Flight/Train No.</label>
-                <input type="text" name="travelDetails" placeholder="e.g., Nagpur Airport / Ajni Stn (6E-2063)"
-                  class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
-              </div>
-            </div>
-
-            <div>
-              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Estimated Time of Arrival at Airport / Railway Station</label>
-              <input type="text" name="eta" placeholder="e.g., 10th Feb 2027, 8:30 AM at Nagpur Airport"
-                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
-            </div>
-
-            <button type="submit" id="rsvpBtn"
-              class="w-full py-3.5 rounded-full bg-sageDeep text-ivory text-xs uppercase tracking-[0.22em] font-semibold hover:bg-sage transition shadow-md">
-              Send RSVP
-            </button>
-
-            <div id="rsvpStatus" class="hidden text-center p-4 rounded-2xl text-sm"></div>
-          </form>
+    <div class="max-w-2xl mx-auto fade-up">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 gold-border shadow-md">
+        <div class="text-center mb-8">
+          <span class="text-xs uppercase tracking-[0.28em] text-goldDark font-semibold">Kindly Respond</span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-sageDeep mt-2 font-semibold">RSVP</h2>
+          <p class="text-sm text-charcoal/75 mt-2">Please confirm your presence &amp; travel details by <strong>15th December 2026</strong>.</p>
         </div>
 
-        <!-- Olive Welcoming Guests Beside the RSVP Card -->
-        <aside class="lg:col-span-5 bg-ivory rounded-3xl p-6 sm:p-8 gold-border shadow-md text-center flex flex-col items-center justify-end">
-          <div class="w-full max-w-[300px] aspect-[3/4] rounded-2xl overflow-hidden bg-sageLight/60 border border-gold/25 mb-5">
-            <img src="image_generation_content/3410778326492459532" alt="Olive happily welcoming wedding guests" class="w-full h-full object-cover" />
+        <form id="rsvpForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Full Name *</label>
+              <input type="text" name="fullName" required placeholder="e.g., Rohan Kulkarni"
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">WhatsApp / Phone *</label>
+              <input type="tel" name="phone" required placeholder="+91 98765 43210"
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
+            </div>
           </div>
-          <span class="text-[11px] uppercase tracking-[0.24em] text-goldDark font-semibold">Head of Welcoming Committee</span>
-          <h3 class="font-serif text-3xl text-sageDeep font-semibold mt-1">Olive Says Hello!</h3>
-          <p class="text-sm text-charcoal/75 mt-2 leading-relaxed">
-            Tail wags and warm greetings await in Pench — send your RSVP so Olive knows to save extra belly rubs and treats for your arrival!
-          </p>
-        </aside>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Will You Join Us? *</label>
+              <select name="attending" required
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
+                <option value="Joyfully Accepts">Joyfully Accepts</option>
+                <option value="Regretfully Declines">Regretfully Declines</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Number of Guests *</label>
+              <select name="guests" required
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5+">5+ Family Group</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Side</label>
+              <select name="side"
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage">
+                <option value="Groom (Parimal)">Groom's Side (Parimal)</option>
+                <option value="Bride (Vaishnavi)">Bride's Side (Vaishnavi)</option>
+                <option value="Common Friends">Common Friends</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Arrival Point &amp; Flight/Train No.</label>
+              <input type="text" name="travelDetails" placeholder="e.g., Nagpur Airport / Ajni Stn (6E-2063)"
+                class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-sageDeep font-semibold mb-1.5">Estimated Time of Arrival at Airport / Railway Station</label>
+            <input type="text" name="eta" placeholder="e.g., 10th Feb 2027, 8:30 AM at Nagpur Airport"
+              class="w-full px-4 py-3 rounded-xl bg-ivory/70 border border-gold/30 text-sm focus:outline-none focus:border-sage" />
+          </div>
+
+          <button type="submit" id="rsvpBtn"
+            class="w-full py-3.5 rounded-full bg-sageDeep text-ivory text-xs uppercase tracking-[0.22em] font-semibold hover:bg-sage transition shadow-md">
+            Send RSVP
+          </button>
+
+          <div id="rsvpStatus" class="hidden text-center p-4 rounded-2xl text-sm"></div>
+        </form>
       </div>
     </div>
   </section>
-
-
-  <!-- Floating Background Music Toggle -->
-  <div id="yt-music-container" class="sr-only" aria-hidden="true">
-    <div id="yt-music-player"></div>
-  </div>
-  <button
-    type="button"
-    id="musicToggleBtn"
-    aria-label="Toggle background music"
-    aria-pressed="false"
-    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-sageDeep/95 text-ivory border border-gold/50 shadow-lg backdrop-blur-md hover:bg-sage transition text-xs uppercase tracking-[0.16em] font-medium">
-    <span id="musicIcon" class="text-goldLight text-sm leading-none">♪</span>
-    <span id="musicLabel">Play Music</span>
-  </button>
 
   <!-- Footer -->
   <footer class="py-12 px-4 bg-sageDeep text-ivory text-center border-t border-gold/30">
