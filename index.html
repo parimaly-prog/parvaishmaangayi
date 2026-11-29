@@ -486,14 +486,14 @@
     </div>
   </section>
 
-  <!-- Floating Music Control & YouTube Player -->
-  <div id="music-widget" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-ivory/95 backdrop-blur-md px-3.5 py-2.5 rounded-full gold-border shadow-lg">
+  <!-- Compact Floating Music Button (No YouTube Thumbnail Shown) -->
+  <div id="music-widget" class="fixed bottom-5 right-5 z-50">
     <button id="musicToggleBtn" type="button" aria-pressed="false"
-      class="flex items-center gap-2 text-xs uppercase tracking-[0.16em] font-semibold text-sageDeep hover:text-goldDark transition">
+      class="flex items-center gap-2 bg-ivory/95 backdrop-blur-md px-4 py-2.5 rounded-full gold-border shadow-lg text-xs uppercase tracking-[0.16em] font-semibold text-sageDeep hover:text-goldDark transition">
       <span id="musicIcon" class="text-sm leading-none">♪</span>
       <span id="musicLabel">Play Music</span>
     </button>
-    <div class="w-[96px] h-[54px] rounded-xl overflow-hidden border border-gold/30 bg-sageDeep shrink-0">
+    <div id="yt-music-player-host" style="position:fixed;left:-9999px;top:-9999px;width:200px;height:200px;opacity:0.01;pointer-events:none;overflow:hidden;">
       <div id="yt-music-player"></div>
     </div>
   </div>
@@ -608,8 +608,8 @@
 
     window.onYouTubeIframeAPIReady = function() {
       ytPlayer = new YT.Player('yt-music-player', {
-        height: '54',
-        width: '96',
+        height: '200',
+        width: '200',
         videoId: YT_MUSIC_VIDEO_ID,
         playerVars: {
           autoplay: 0,
