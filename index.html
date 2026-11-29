@@ -486,6 +486,18 @@
     </div>
   </section>
 
+  <!-- Floating Music Control & YouTube Player -->
+  <div id="music-widget" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-ivory/95 backdrop-blur-md px-3.5 py-2.5 rounded-full gold-border shadow-lg">
+    <button id="musicToggleBtn" type="button" aria-pressed="false"
+      class="flex items-center gap-2 text-xs uppercase tracking-[0.16em] font-semibold text-sageDeep hover:text-goldDark transition">
+      <span id="musicIcon" class="text-sm leading-none">♪</span>
+      <span id="musicLabel">Play Music</span>
+    </button>
+    <div class="w-[96px] h-[54px] rounded-xl overflow-hidden border border-gold/30 bg-sageDeep shrink-0">
+      <div id="yt-music-player"></div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="py-12 px-4 bg-sageDeep text-ivory text-center border-t border-gold/30">
     <p class="font-serif text-3xl text-white">Parimal <span class="text-gold">&amp;</span> Vaishnavi</p>
@@ -588,7 +600,6 @@
       if (!ytReady || !ytPlayer) return;
       try {
         ytPlayer.unMute();
-        ytPlayer.setVolume(55);
         ytPlayer.seekTo(0, true);
         ytPlayer.playVideo();
         setMusicUiState(true);
@@ -597,8 +608,8 @@
 
     window.onYouTubeIframeAPIReady = function() {
       ytPlayer = new YT.Player('yt-music-player', {
-        height: '1',
-        width: '1',
+        height: '54',
+        width: '96',
         videoId: YT_MUSIC_VIDEO_ID,
         playerVars: {
           autoplay: 0,
